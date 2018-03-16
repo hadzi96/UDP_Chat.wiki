@@ -6,8 +6,8 @@ The Clients send continuously packets to each other in order to achieved the UDP
 
 How to start: <br>
 First start the server. The server needs to be set up with port forwarding and to have a known ip address.
-then start a client with serverIP and port 7070 for exmpl.
-after that another client with serverIP and port 7071 for example. 
+Then start a client with serverIP and port 7070.
+after that another client with serverIP and port 7071. 
 those ports are only for the server client connection.
 
 after the server binds the clients it will terminate.

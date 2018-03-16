@@ -9,6 +9,6 @@ First start the server. The server needs to be set up with port forwarding and t
 Then start a client with serverIP and port 7070.
 after that another client with serverIP and port 7071. 
 those ports are only for the server client connection.
-
-after the server binds the clients it will terminate.
+<br><br>
+After the server binds the clients it will terminate.
 And a p2p connection between the clients is established.

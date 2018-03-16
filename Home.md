@@ -1,4 +1,4 @@
-Description:
+Description:<br>
 The Server acts like a middle man. He waits for each client to send him a message, sends them the ip and port 
 from the other client and gets out of the picture in order to create a p2p connection between the two clients.
 
